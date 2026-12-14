@@ -106,3 +106,6 @@ Dependências em tempo de execução: apenas `libSDL2-2.0.so.0` e a glibc do sis
 - Se o cartão for arrancado no meio da cópia, a thread pode ficar bloqueada no kernel até o dispositivo falhar.
 - Mensagens da interface em português, sem acentos (fonte bitmap Latin-1 embutida; nomes de arquivo com acentos aparecem normalmente).
 - Menu "Tools" do ROCKNIX não verificado: o app é lançado por Ports.
+
+## Licença
+MIT, ver [LICENSE](LICENSE). Componentes de terceiros (fonte DejaVu, SDL2): [THIRD-PARTY.md](THIRD-PARTY.md).
